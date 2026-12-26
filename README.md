@@ -1,5 +1,5 @@
 <p align="left">
-  <img alt="Killua sitting on a rooftop overlooking Yorknew City at night" src="./assets/banner.png" width="100%">
+  <img alt="Killua sitting on a rooftop overlooking Yorknew City at night" src="./assets/banner.webp" width="100%">
 </p>
 <p align="left">
   <samp>
